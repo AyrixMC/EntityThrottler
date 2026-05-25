@@ -1,0 +1,6 @@
+chunk-entity-threshold: 50
+throttle-delay-ms: 100
+monitoring-interval-ticks: 20
+exempt-entity-types:
+  - "PLAYER"
+  - "ARMOR_STAND"

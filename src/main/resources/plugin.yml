@@ -1,0 +1,13 @@
+name: EntityThrottler
+version: '${version}'
+main: cc.entitythrottler.entityThrottler.EntityThrottler
+api-version: '1.21'
+depend: [ProtocolLib]
+commands:
+  cemanager:
+    description: Entity Throttler base command.
+    permission: entitythrottler.admin
+    aliases: [cem]
+permissions:
+  entitythrottler.admin:
+    default: op
